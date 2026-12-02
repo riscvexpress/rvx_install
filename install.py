@@ -451,6 +451,9 @@ def cmd_setup_readme():
         f.write('\n'.join(line_list) + '\n')
         f.truncate()
     print('generated {0}'.format(output_file))
+    license_file = os.path.join(HOME_PATH, 'LICENSE.md')
+    shutil.copyfile(os.path.join(HOME_PATH, 'rvx_install', 'LICENSE.md'), license_file)
+    print('generated {0}'.format(license_file))
     return 0
 
 
